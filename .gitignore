@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Python helper (later)
+__pycache__/
+*.pyc
+.venv/
+
+# Models and large files never go in git
+models/
+*.mlmodelc/
+*.safetensors
+*.gguf
+
+# Secrets (cloud API key, later)
+.env
+*.key
